@@ -2,15 +2,13 @@
   <tr>
     <td>
 
-# hi, i'm emma 👩🏽‍💻
+## hi, i'm emma 👩🏽‍💻
+<img align='right' src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" width="250" />
 
-i'm a CS student and creative builder
+*i'm a CS student and creative builder!*
 
-when i'm not coding, you can find me at the gym, learning new things, or building random projects
-
----
+*when i'm not coding, you can find me at the gym, learning new things or building random projects*
 
 
-<img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" width="250" />
 
 </table>
